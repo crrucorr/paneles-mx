@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Sistema de diseño — PRD: paleta premium interiorismo */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+:root {
+  --background: #fafaf8;
+  --foreground: #1a1a1a;
+  --primary: #8b7355;
+  --primary-hover: #7a6349;
+  --secondary: #d4c5b2;
+  --accent: #c4956a;
+  --muted: #f0ede8;
+  --border: #e5e0d8;
+  --destructive: #dc2626;
+  --success: #16a34a;
+}
+
+.dark {
+  --background: #141413;
+  --foreground: #f5f5f0;
+  --primary: #c4956a;
+  --primary-hover: #d4a57a;
+  --secondary: #3d3830;
+  --accent: #8b7355;
+  --muted: #262522;
+  --border: #3d3830;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
